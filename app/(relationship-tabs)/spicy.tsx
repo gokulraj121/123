@@ -110,7 +110,7 @@ export default function SpicyScreen() {
   };
 
   return (
-    <GestureHandlerRootView style={{ flex: 1 }}>
+    <GestureHandlerRootView style={styles.root}>
       <LinearGradient colors={['#1a1a1a', '#2d2d2d']} style={styles.container}>
         <View style={styles.header}>
           <Flame color="#FF3B30" size={32} />
@@ -164,6 +164,9 @@ export default function SpicyScreen() {
 }
 
 const styles = StyleSheet.create({
+  root: {
+    flex: 1,
+  },
   container: {
     flex: 1,
   },
