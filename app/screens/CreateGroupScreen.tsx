@@ -30,7 +30,7 @@ export default function CreateGroupScreen({ navigation, onGroupCreated }: any) {
   const [selectedContacts, setSelectedContacts] = useState<Contact[]>([]);
 
   const toggleContact = (contact: Contact) => {
-    if (selectedContacts.find(c => c.id === contact.id)) {
+    if (selectedContacts.some(c => c.id === contact.id)) {
       setSelectedContacts(selectedContacts.filter(c => c.id !== contact.id));
     } else {
       setSelectedContacts([...selectedContacts, contact]);
