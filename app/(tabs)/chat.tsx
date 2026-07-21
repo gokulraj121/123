@@ -234,6 +234,9 @@ const styles = StyleSheet.create({
     marginVertical: 10,
     padding: 12,
     borderRadius: 12,
+    width: '100%',
+    maxWidth: 760, // 800 - margin
+    alignSelf: 'center',
   },
   searchPlaceholder: {
     color: '#888',
@@ -242,6 +245,9 @@ const styles = StyleSheet.create({
   },
   chatList: {
     paddingHorizontal: 20,
+    width: '100%',
+    maxWidth: 800,
+    alignSelf: 'center',
   },
   chatItem: {
     flexDirection: 'row',
