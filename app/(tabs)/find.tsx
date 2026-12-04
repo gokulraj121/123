@@ -115,6 +115,9 @@ const styles = StyleSheet.create({
     margin: 20,
     padding: 10,
     borderRadius: 10,
+    width: '100%',
+    maxWidth: 760,
+    alignSelf: 'center',
   },
   searchPlaceholder: {
     color: '#888',
@@ -122,6 +125,9 @@ const styles = StyleSheet.create({
   },
   cardList: {
     padding: 20,
+    width: '100%',
+    maxWidth: 800,
+    alignSelf: 'center',
   },
   card: {
     height: 400,

@@ -185,6 +185,9 @@ const styles = StyleSheet.create({
   content: {
     flex: 1,
     padding: 10,
+    width: '100%',
+    maxWidth: 800,
+    alignSelf: 'center',
   },
   grid: {
     padding: 10,

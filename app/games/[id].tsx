@@ -103,6 +103,9 @@ const styles = StyleSheet.create({
   content: {
     flex: 1,
     padding: 20,
+    width: '100%',
+    maxWidth: 800,
+    alignSelf: 'center',
   },
   gameInfo: {
     alignItems: 'center',
